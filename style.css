@@ -1,0 +1,65 @@
+body {
+  font-family: system-ui, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  background: linear-gradient(90deg, #1cb5e0 0%, #000851 100%);
+}
+.video-card {
+  width: 640px;
+  background: #c0e9f5;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+video {
+  width: 100%;
+  border-radius: 8px;
+  background: #000;
+}
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+button {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #f8f9fb;
+  cursor: pointer;
+}
+button:active {
+  transform: translateY(1px);
+}
+input[type="range"] {
+  flex: 1;
+  -webkit-appearance: none;
+  height: 6px;
+  background: #e6eef8;
+  border-radius: 6px;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #2b6cb0;
+  cursor: pointer;
+}
+.time {
+  font-family: monospace;
+  font-size: 13px;
+  color: #334155;
+}
+select {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
